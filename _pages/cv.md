@@ -5,43 +5,42 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format. Don't actually
 
 
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Studying Material Science Engineering at Cornell.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Material Science. Engineering*  
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
+- **Software:** Autodesk Fusion 360
+- **Programming:** Python
 - **Tools:** 3D Printing, Laser Cutting  
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Portfolio Project**:  
+  *Designing an optimal truss*  
+  - Proposed a possible truss
+  - Checked it against factor of safety and given loads
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **Mathnasium**
+  Sep, 2024 to Dec, 2026  
+  - Tutored k-12 Math
 
 ---
 
@@ -51,7 +50,7 @@ One or two sentences: what you are studying, and what you are looking for next.
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Member of a Cornell Assistive Technologies 
 
 ---
 
